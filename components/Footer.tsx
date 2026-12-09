@@ -206,8 +206,8 @@ function Footer() {
 
             <p className="text-gray-800 text-xs mt-3 ">
               501-(c) Non-Profit Organization{" "}
-              <div className="inline text-base mx-1">|</div> Made by Kevin Liu
-              for PlantSTEM
+              <div className="inline text-base mx-1">|</div>{" "}
+              <a href="https://www.kevinliu.studio">Kevin Liu</a>
             </p>
           </div>
         </div>

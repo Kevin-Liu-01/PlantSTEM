@@ -26,6 +26,29 @@ export default function Document() {
                 */}
 
         <link rel="icon" href="/favicon.png" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: "PlantSTEM",
+              url: "https://plant-stem.vercel.app",
+              author: {
+                "@type": "Person",
+                "@id": "https://www.kevinliu.studio/#kevin",
+                name: "Kevin Liu",
+                url: "https://www.kevinliu.studio",
+                sameAs: [
+                  "https://github.com/Kevin-Liu-01",
+                  "https://x.com/kevskgs",
+                  "https://www.linkedin.com/in/kevin-liu-princeton",
+                ],
+              },
+              creator: { "@id": "https://www.kevinliu.studio/#kevin" },
+            }),
+          }}
+        />
 
         <link
           rel="stylesheet"
